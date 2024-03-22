@@ -1,0 +1,5 @@
+Encrypted :
+./ccrypt -e -K "YourPassword" FILE or /path/to/FILE
+
+Decrypted :
+./ccrypt -d -K "YourPassword" FILE or /path/to/FILE
